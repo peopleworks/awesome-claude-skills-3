@@ -322,6 +322,7 @@ Skills that ship with Claude Code or are maintained by Anthropic.
 - [competitive-analysis](https://github.com/anthropics/skills) - Performs competitive analysis of tools, frameworks, or products with feature matrices and recommendations.
 - [tutorial-writer](https://github.com/anthropics/skills) - Creates step-by-step tutorials with prerequisites, code examples, expected outputs, and troubleshooting sections.
 - [whitepaper-drafter](https://github.com/anthropics/skills) - Drafts technical whitepapers with abstract, methodology, findings, and conclusion sections.
+- [signs-of-ai](https://github.com/peopleworks/SignsofAI) - Removes the tells of AI-generated writing in English and Spanish, or judges whether a text reads as AI-written.
 
 ## Workflow & Automation
 
